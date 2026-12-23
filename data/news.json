@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T18:52:53.113148",
-  "updated_str": "2026年12月22日 18:52",
+  "updated_at": "2026-12-23T00:12:26.883938",
+  "updated_str": "2026年12月23日 00:12",
   "total_count": 100,
   "articles": [
     {
@@ -9,7 +9,7 @@
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202611280000157.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T18:52:53.113148",
+      "published_at": "2026-12-23T00:12:26.883938",
       "published_str": "12月12日08:29",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202612120000241-w200_0.jpg",
       "troupe": "star",
@@ -25,7 +25,7 @@
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202611140000176.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T18:52:53.113148",
+      "published_at": "2026-12-23T00:12:26.883938",
       "published_str": "11月28日07:28",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202611280000157-w200_0.jpg",
       "troupe": "cosmos",
@@ -41,7 +41,7 @@
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202610240000048.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T18:52:53.113148",
+      "published_at": "2026-12-23T00:12:26.883938",
       "published_str": "11月14日08:10",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202611140000176-w200_0.jpg",
       "troupe": "flower",
@@ -57,8 +57,8 @@
       "link": "https://kageki.hankyu.co.jp/news/20260909_001.html",
       "source": "宝塚歌劇公式",
       "source_type": "official",
-      "published_at": "2026-12-22T17:52:53.117186",
-      "published_str": "2026/12/22 17:52",
+      "published_at": "2026-12-22T23:12:26.886926",
+      "published_str": "2026/12/22 23:12",
       "image": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=800&auto=format&fit=crop&q=80",
       "troupe": "flower",
       "troupe_name": "花組",
@@ -74,8 +74,8 @@
       "link": "https://natalie.mu/stage/news/690198",
       "source": "ステージナタリー",
       "source_type": "media",
-      "published_at": "2026-12-22T15:52:53.117186",
-      "published_str": "2026/12/22 15:52",
+      "published_at": "2026-12-22T21:12:26.886926",
+      "published_str": "2026/12/22 21:12",
       "image": "https://images.unsplash.com/photo-1469488865564-c2de10f69f96?w=800&auto=format&fit=crop&q=80",
       "troupe": "star",
       "troupe_name": "星組",
@@ -91,8 +91,8 @@
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202607250000046.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T06:52:53.117186",
-      "published_str": "2026/12/22 06:52",
+      "published_at": "2026-12-22T12:12:26.886926",
+      "published_str": "2026/12/22 12:12",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202607250000046-w1300_0.jpg",
       "troupe": "cosmos",
       "troupe_name": "宙組",
@@ -102,6 +102,22 @@
         "水美舞斗"
       ],
       "summary": "宙組トップスター桜木みなとと春乃さくらを中心に、2番手水美舞斗、瑠風輝らが結集。情熱的でスケール感あふれる新作ミュージカルを上演。"
+    },
+    {
+      "id": "seed_006",
+      "title": "星組トップスター礼真琴 スペシャル特集！圧倒的なカリスマと輝きでファンを魅了",
+      "link": "https://kageki.hankyu.co.jp/news/index.html",
+      "source": "宝塚歌劇公式",
+      "source_type": "official",
+      "published_at": "2026-12-22T00:12:26.886926",
+      "published_str": "2026/12/22 00:12",
+      "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&auto=format&fit=crop&q=80",
+      "troupe": "star",
+      "troupe_name": "星組",
+      "stars": [
+        "礼真琴"
+      ],
+      "summary": "唯一無二の歌唱力と卓越したダンスで星組を牽引するトップスター礼真琴。最新特集やステージ情報にファンの熱い視線が集まる。"
     },
     {
       "id": "c8472eeac55e",
@@ -118,6 +134,24 @@
       "summary": "【FNS歌謡祭】M!LK、宝塚歌劇団花組とコラボ「惚れちゃうぜ滅！」「景気が良い！」 花組の粋なサプライズも話題に  山陽新聞"
     },
     {
+      "id": "seed_007",
+      "title": "【観劇レポ】星組トップスター暁千星のダイナミックなダンス！詩ちづるとの息を呑むデュエットに熱狂",
+      "link": "https://ameblo.jp/imoko3838/entry-12979042063.html",
+      "source": "宝塚ファンのいもこブログ",
+      "source_type": "fan",
+      "published_at": "2026-12-21T21:12:26.886926",
+      "published_str": "2026/12/21 21:12",
+      "image": "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=800&auto=format&fit=crop&q=80",
+      "troupe": "star",
+      "troupe_name": "星組",
+      "stars": [
+        "暁千星",
+        "詩ちづる",
+        "天飛華音"
+      ],
+      "summary": "抜群の身体能力と華やかな笑顔で星組を牽引するトップスター暁千星。トップ娘役詩ちづるとの美しいリフトや熱い群舞に客席から惜しみない拍手！"
+    },
+    {
       "id": "e745ce436942",
       "title": "宝塚歌劇団花組、M!LKと「好きすぎて滅！」コラボ決定 地上波音楽特番『2026 FNS歌謡祭 夏』【出演一覧】",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM3dNRm9ORmpZbVJTUDFaTWdhZlVqcENBbEFtSXBRcFFMbnpyam8tY2dzT2J0NFlmZ2pfaVJWNFFFa1hoT0MzQjdjWGJPcmR3My1uRzJrUlNuekdEYlNqMERhNF9GZWhfdHk1NHkyNF95RjNEem1BUjVsZm0wbFlHOTNRTjcxZWkzb1FpMkVWYTdCOVZVdGdueTZZZ3VBR0VvWk51RHljVTl1TWNaRzRzcU0tUU13RnFLTllGMXh3WUZCNF9PbWZJeW8xb3VEd3dfTlF6RU1qcVV4YXJDM1pVN0R3?oc=5",
@@ -132,47 +166,13 @@
       "summary": "宝塚歌劇団花組、M!LKと「好きすぎて滅！」コラボ決定 地上波音楽特番『2026 FNS歌謡祭 夏』【出演一覧】  山陽新聞"
     },
     {
-      "id": "seed_006",
-      "title": "星組トップスター礼真琴 スペシャル特集！圧倒的なカリスマと輝きでファンを魅了",
-      "link": "https://kageki.hankyu.co.jp/news/index.html",
-      "source": "宝塚歌劇公式",
-      "source_type": "official",
-      "published_at": "2026-12-21T18:52:53.117186",
-      "published_str": "2026/12/21 18:52",
-      "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&auto=format&fit=crop&q=80",
-      "troupe": "star",
-      "troupe_name": "星組",
-      "stars": [
-        "礼真琴"
-      ],
-      "summary": "唯一無二の歌唱力と卓越したダンスで星組を牽引するトップスター礼真琴。最新特集やステージ情報にファンの熱い視線が集まる。"
-    },
-    {
-      "id": "seed_007",
-      "title": "【観劇レポ】星組トップスター暁千星のダイナミックなダンス！詩ちづるとの息を呑むデュエットに熱狂",
-      "link": "https://ameblo.jp/imoko3838/entry-12979042063.html",
-      "source": "宝塚ファンのいもこブログ",
-      "source_type": "fan",
-      "published_at": "2026-12-21T15:52:53.117186",
-      "published_str": "2026/12/21 15:52",
-      "image": "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=800&auto=format&fit=crop&q=80",
-      "troupe": "star",
-      "troupe_name": "星組",
-      "stars": [
-        "暁千星",
-        "詩ちづる",
-        "天飛華音"
-      ],
-      "summary": "抜群の身体能力と華やかな笑顔で星組を牽引するトップスター暁千星。トップ娘役詩ちづるとの美しいリフトや熱い群舞に客席から惜しみない拍手！"
-    },
-    {
       "id": "seed_008",
       "title": "花組トップ永久輝せあ 全国ツアー『マジシャンの憂鬱』盛況！事故死の真相解明クールな魔術師",
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202608080000047.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-21T12:52:53.117186",
-      "published_str": "2026/12/21 12:52",
+      "published_at": "2026-12-21T18:12:26.886926",
+      "published_str": "2026/12/21 18:12",
       "image": "https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?w=800&auto=format&fit=crop&q=80",
       "troupe": "flower",
       "troupe_name": "花組",
@@ -203,7 +203,7 @@
       "link": "https://kageki.hankyu.co.jp/news/20261222_001.html",
       "source": "宝塚歌劇公式",
       "source_type": "official",
-      "published_at": "2026-12-22T18:52:53.113148",
+      "published_at": "2026-12-23T00:12:26.883938",
       "published_str": "2026.12.22",
       "image": "https://kageki.hankyu.co.jp/common/images/label_new_r_s.png",
       "troupe": "all",
@@ -217,7 +217,7 @@
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202612120000241.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T18:52:53.113148",
+      "published_at": "2026-12-23T00:12:26.883938",
       "published_str": "12月12日08:29",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202612120000241-w200_0.jpg",
       "troupe": "moon",
@@ -233,7 +233,7 @@
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202609260000032.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T18:52:53.113148",
+      "published_at": "2026-12-23T00:12:26.883938",
       "published_str": "10月24日07:51",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202610240000048-w200_0.jpg",
       "troupe": "moon",
@@ -242,6 +242,24 @@
         "鳳月杏"
       ],
       "summary": "月組トップ鳳月杏「今だから打ち込めた」退団目前、さらなる進化　プレサヨナラ公演「NINE」\n[9月26日07:29]"
+    },
+    {
+      "id": "seed_003",
+      "title": "月組トップスター鳳月杏＆天紫珠李が魅せる洗練の大人の愛！東急シアターオーブ公演『NINE』開幕",
+      "link": "https://kageki.hankyu.co.jp/news/20260908_001.html",
+      "source": "宝塚歌劇公式",
+      "source_type": "official",
+      "published_at": "2026-12-22T19:12:26.886926",
+      "published_str": "2026/12/22 19:12",
+      "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&auto=format&fit=crop&q=80",
+      "troupe": "moon",
+      "troupe_name": "月組",
+      "stars": [
+        "鳳月杏",
+        "天紫珠李",
+        "風間柚乃"
+      ],
+      "summary": "抜群の演技力とダンディズムを誇る月組トップスター鳳月杏と、華やかなトップ娘役天紫珠李。2番手スター風間柚乃と共に深みのあるドラマを熱演。"
     },
     {
       "id": "1900907104c7",
@@ -258,31 +276,13 @@
       "summary": "オーナー様ご招待イベント ～宝塚歌劇団 宙組公演「黒蜥蜴」～  山陽新聞"
     },
     {
-      "id": "seed_003",
-      "title": "月組トップスター鳳月杏＆天紫珠李が魅せる洗練の大人の愛！東急シアターオーブ公演『NINE』開幕",
-      "link": "https://kageki.hankyu.co.jp/news/20260908_001.html",
-      "source": "宝塚歌劇公式",
-      "source_type": "official",
-      "published_at": "2026-12-22T13:52:53.117186",
-      "published_str": "2026/12/22 13:52",
-      "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&auto=format&fit=crop&q=80",
-      "troupe": "moon",
-      "troupe_name": "月組",
-      "stars": [
-        "鳳月杏",
-        "天紫珠李",
-        "風間柚乃"
-      ],
-      "summary": "抜群の演技力とダンディズムを誇る月組トップスター鳳月杏と、華やかなトップ娘役天紫珠李。2番手スター風間柚乃と共に深みのあるドラマを熱演。"
-    },
-    {
       "id": "seed_004",
       "title": "雪組新トップコンビ朝美絢＆音彩唯が放つ圧倒的な輝き！新生雪組の華麗なるスタート",
       "link": "https://www.nikkansports.com/entertainment/column/takarazuka/news/202609120000072.html",
       "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T10:52:53.117186",
-      "published_str": "2026/12/22 10:52",
+      "published_at": "2026-12-22T16:12:26.886926",
+      "published_str": "2026/12/22 16:12",
       "image": "https://www.nikkansports.com/entertainment/column/takarazuka/news/img/202609120000072-w1300_0.jpg",
       "troupe": "snow",
       "troupe_name": "雪組",
@@ -294,23 +294,23 @@
       "summary": "雪組トップスター朝美絢と新トップ娘役音彩唯による新生雪組が本格始動。専科から異動した2番手スター瀬央ゆりあとの息もぴったり。"
     },
     {
-      "id": "d865f1dc1414",
+      "id": "52d0d55cd2a1",
       "title": "【宝塚】月組副組長に人気スター英かおとが就任へ　来年３月29日付",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRk9nSFlOSTRVUGZNRW9QVDFXcm9qOUl2RWNDZFFSVllSbzBFR19jOTVoRlFkcThpYlhFNHU0Y2FpMTVKVDBrSnZCaHNKS1JJLUw4REZTeFF0dXdrblRrQTNDb0dwcVBtOVZhRnU5X21yT2xxTnpURExITmk4QnVtSTBGZXJvZ2RWMDN6VzZIV0RrbnYxWi0tMDkxWjJyMHZPZ2E4cW1PeGlmR29XSy1xZml30gGkAUFVX3lxTE1SR25BWDY4SklWV2ZaSkU3djZYUHVPUWhGcVBjYzVmQXlBcG55VUFKa0VPZlhPdTlsMS02MDUwMnNpekVaNmdvYUVnRXl0blhib1ZZd1JvNUJaMkRneE9sOEtCU0ZOMGtfcjRYWUQzd3MtNm9yX0NsOXQ1NXk2VjhvVW0zbFRDTUZOOWNhc0JQTmVHa1pHRGM1UWJNSk1obmg3WndZ?oc=5",
-      "source": "ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTT0NaOHRnQUFwLXU2TzJzTmFodThUcGNiS04wbFhzR2JhakJBT3dpaFNoYll1Q3QyamRNV1ZOb3FNTXRPcEp1Q0hQeW9PMTZ2eW5vYWJmY1R2V01mTWRyNmNmUXBoWHNGN2ZaS3Z2T2JDSGVLNldZUFBzWEFzWFXSAX9BVV95cUxQU09DWjh0Z0FBcC11Nk8yc05haHU4VHBjYktOMGxYc0diYWpCQU93aWhTaGJZdUN0MmpkTVdWTm9xTU10T3BKdUNIUHlvTzE2dnlub2FiZmNUdldNZk1kcjZjZlFwaFhzRjdmWkt2dk9iQ0hlSzZXWVBQc1hBc1hV?oc=5",
+      "source": "日刊スポーツ",
       "source_type": "media",
-      "published_at": "2026-12-22T08:46:00",
+      "published_at": "2026-12-22T08:46:02",
       "published_str": "2026/12/22 08:46",
       "image": null,
       "troupe": "moon",
       "troupe_name": "月組",
       "stars": [],
-      "summary": "【宝塚】月組副組長に人気スター英かおとが就任へ　来年３月29日付  ｄメニューニュース"
+      "summary": "【宝塚】月組副組長に人気スター英かおとが就任へ　来年３月29日付  日刊スポーツ"
     },
     {
-      "id": "cacfb495229e",
-      "title": "【宝塚】月組副組長に人気スター英かおとが就任へ 来年３月29日付 (日刊スポーツ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0gxaUJnTW9ybXRhUWVBQ2dESl9UNWdRS0R2ZEF5NDlRbXUyNEhWNmQ3dVpFVFRJb3p6ZFBFanh1dlQ5a0QzcS1PUFZCaWN4bEIxNVkyYlN2QnNXYWljaWsySjhpTzBpcWJ1QV9IQWJBUEpFU003dnEtRnJIdXMyOFByTTVkRlk2czZMNXJB?oc=5",
+      "id": "9e93b34fd686",
+      "title": "【宝塚】月組副組長に人気スター英かおとが就任へ 来年３月29日付（日刊スポーツ）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QdmtJc3lJZFQ0ejVTV3R3V1Bjb1JrUUJ0TlM1NjJEci1xNU5JMXo0QVotWF9oRXF3Zy04M3dUWkxmcjc2eW9KWkRUczZoeGNWLXMwenZlRXZIUEpDZDA4SERmS1BMbGI4WXk3S0ZSdzVCQ0xtLVllMmFrVDVDc0E?oc=5",
       "source": "Yahoo!ニュース",
       "source_type": "media",
       "published_at": "2026-12-22T08:46:00",
@@ -319,21 +319,39 @@
       "troupe": "moon",
       "troupe_name": "月組",
       "stars": [],
-      "summary": "【宝塚】月組副組長に人気スター英かおとが就任へ 来年３月29日付 (日刊スポーツ)  Yahoo!ニュース"
+      "summary": "【宝塚】月組副組長に人気スター英かおとが就任へ 来年３月29日付（日刊スポーツ）  Yahoo!ニュース"
     },
     {
-      "id": "7f308b3f8a9e",
-      "title": "退団控える夢奈瑠音に代わり、英かおとが宝塚歌劇団月組副組長に就任（ステージナタリー）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fMXhXNkJrcFVZZkVSSl9rMzBIanlFZlNxdG8tVy1RN1JzVXhvOVptdUR0eUZzZkltZWc0ek8wWnFXQmJZQzV0czUwZjNDQ3BnOTl1Y25mR1Q4eGs4QUxGSkNJczFYMzhiU2lPVzUwRWt1OHBNdmZ1Q0J2LWVBbE0?oc=5",
-      "source": "Yahoo!ニュース",
+      "id": "0dbcfb1e46b3",
+      "title": "退団控える夢奈瑠音に代わり、英かおとが宝塚歌劇団月組副組長に就任",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RUFYybEg0NDREVUhVX01EYTZmWUxtWkMtR2FIUVJJYTBjRjM0eUc2TWFnRWx6VFcwMXU3dlJEeGJQZHdMWEFJbVdTeG0?oc=5",
+      "source": "ナタリー",
       "source_type": "media",
-      "published_at": "2026-12-22T08:15:10",
-      "published_str": "2026/12/22 08:15",
+      "published_at": "2026-12-22T08:14:00",
+      "published_str": "2026/12/22 08:14",
       "image": null,
       "troupe": "moon",
       "troupe_name": "月組",
       "stars": [],
-      "summary": "退団控える夢奈瑠音に代わり、英かおとが宝塚歌劇団月組副組長に就任（ステージナタリー）  Yahoo!ニュース"
+      "summary": "退団控える夢奈瑠音に代わり、英かおとが宝塚歌劇団月組副組長に就任  ナタリー"
+    },
+    {
+      "id": "seed_011",
+      "title": "宙組・水美舞斗の圧巻のダンス！トップスター桜木みなとと共に刻む新たな歴史",
+      "link": "https://kageki.hankyu.co.jp/news/20260901_004.html",
+      "source": "宝塚歌劇公式",
+      "source_type": "official",
+      "published_at": "2026-12-20T00:12:26.886926",
+      "published_str": "2026/12/20 00:12",
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800&auto=format&fit=crop&q=80",
+      "troupe": "cosmos",
+      "troupe_name": "宙組",
+      "stars": [
+        "水美舞斗",
+        "桜木みなと",
+        "春乃さくら"
+      ],
+      "summary": "宙組へ異動し2番手スターとして躍動する水美舞斗。桜木みなとトップ体制の宙組に更なるダイナミズムと熱気をもたらしています。"
     },
     {
       "id": "754964de275f",
@@ -348,24 +366,6 @@
       "troupe_name": "月組",
       "stars": [],
       "summary": "月組 副組長の就任について  宝塚歌劇公式ホームページ"
-    },
-    {
-      "id": "seed_011",
-      "title": "宙組・水美舞斗の圧巻のダンス！トップスター桜木みなとと共に刻む新たな歴史",
-      "link": "https://kageki.hankyu.co.jp/news/20260901_004.html",
-      "source": "宝塚歌劇公式",
-      "source_type": "official",
-      "published_at": "2026-12-19T18:52:53.117186",
-      "published_str": "2026/12/19 18:52",
-      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800&auto=format&fit=crop&q=80",
-      "troupe": "cosmos",
-      "troupe_name": "宙組",
-      "stars": [
-        "水美舞斗",
-        "桜木みなと",
-        "春乃さくら"
-      ],
-      "summary": "宙組へ異動し2番手スターとして躍動する水美舞斗。桜木みなとトップ体制の宙組に更なるダイナミズムと熱気をもたらしています。"
     },
     {
       "id": "88eb91c014bd",
@@ -394,20 +394,6 @@
       "troupe_name": "花組",
       "stars": [],
       "summary": "宝塚1〜2月のライブ配信はいつ買う？｜花組エリザベートと月組退団公演、登録日の選び方  BANGER!!!（バンガー!!!）映画評論・情報サイト"
-    },
-    {
-      "id": "32bc69d026ea",
-      "title": "「娘を生後7カ月で亡くした」悲痛告白に元宝塚トップスター・龍真咲を思いやる声あふれる「お心が日々の中で軽くなるよう祈っています」（文春オンライン）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhUWlQODhpdnE1b0d5Y2V3RnlQWFZEeFltQlNoVUkyRTlvN0Foc1ZFdWZlUzdiM1I3cDc2Zk9IQVBJRXQ5NkhmLW1xSGhzMVlWWDI4bGpFd0xmVFg2ZTFza1BrQnpvNUYzS1RFMmItc05GZktFOV91bmVSbWlyUTg?oc=5",
-      "source": "Yahoo!ニュース",
-      "source_type": "media",
-      "published_at": "2026-12-19T08:12:16",
-      "published_str": "2026/12/19 08:12",
-      "image": null,
-      "troupe": "star",
-      "troupe_name": "星組",
-      "stars": [],
-      "summary": "「娘を生後7カ月で亡くした」悲痛告白に元宝塚トップスター・龍真咲を思いやる声あふれる「お心が日々の中で軽くなるよう祈っています」（文春オンライン）  Yahoo!ニュース"
     },
     {
       "id": "ef791c483a47",
@@ -452,18 +438,22 @@
       "summary": "宝塚の人気作が岡宮来夢主演で上演！ミュージカル『星影の人-沖田総司・まぼろしの青春-』観劇レビュー  エントレ"
     },
     {
-      "id": "acf6a328f36c",
-      "title": "宝塚歌劇花組「ミュージカル『エリザベート－愛と死の輪舞（ロンド）－』」より。",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUnljMzBQZndYYmJCSXpaZnJVQ04zVEhzNlBlMnJrMU9vYjZEajFSWHAzQTRaanhJaVI4c3VnMEh1TXpRRE5VakR0Y3c5SGpqTmlsWlZKOVhlOFFYV0ZNYmhn?oc=5",
-      "source": "ナタリー",
-      "source_type": "media",
-      "published_at": "2026-12-18T16:37:55",
-      "published_str": "2026/12/18 16:37",
-      "image": null,
-      "troupe": "flower",
-      "troupe_name": "花組",
-      "stars": [],
-      "summary": "宝塚歌劇花組「ミュージカル『エリザベート－愛と死の輪舞（ロンド）－』」より。  ナタリー"
+      "id": "seed_009",
+      "title": "雪組トップスター朝美絢と新トップ娘役音彩唯が紡ぐ新たな絆！大劇場公演開幕",
+      "link": "https://kageki.hankyu.co.jp/news/20260904_003.html",
+      "source": "宝塚歌劇公式",
+      "source_type": "official",
+      "published_at": "2026-12-21T00:12:26.886926",
+      "published_str": "2026/12/21 00:12",
+      "image": "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?w=800&auto=format&fit=crop&q=80",
+      "troupe": "snow",
+      "troupe_name": "雪組",
+      "stars": [
+        "朝美絢",
+        "音彩唯",
+        "瀬央ゆりあ"
+      ],
+      "summary": "雪組トップスター朝美絢を中心に、新トップ娘役音彩唯、2番手スター瀬央ゆりあが織りなす華麗なステージ。温かみのある歌声と華やかな演技で魅了。"
     },
     {
       "id": "db5d2dc46ecb",
@@ -497,6 +487,24 @@
       "summary": "【連載】91歳の元宝塚女優・浜木綿子「忍耐強く!! 負けないで!!」新しい仕事に挑戦した1年間の最終回で“贈る言葉”（2ページ目）  週刊女性PRIME"
     },
     {
+      "id": "seed_010",
+      "title": "【初日レポ】月組『NINE』初日観劇！鳳月杏の圧倒的な大人の魅力と天紫珠李の美しさ",
+      "link": "https://ameblo.jp/imoko3838/entry-12978350163.html",
+      "source": "宝塚ファンのいもこブログ",
+      "source_type": "fan",
+      "published_at": "2026-12-20T20:12:26.886926",
+      "published_str": "2026/12/20 20:12",
+      "image": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&auto=format&fit=crop&q=80",
+      "troupe": "moon",
+      "troupe_name": "月組",
+      "stars": [
+        "鳳月杏",
+        "天紫珠李",
+        "風間柚乃"
+      ],
+      "summary": "月組東急シアターオーブ公演『NINE』の初日観劇記！鳳月杏の色気と哀愁漂う大人の男役像、天紫珠李と風間柚乃の好演を熱く語る。"
+    },
+    {
       "id": "977722330f67",
       "title": "鳳月杏と天紫珠李を超特大写真で！宝塚歌劇団「すみれ通信」23日付サンスポ大阪本社発行版で掲載 ウエブで先行予約発売スタート",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSi00QWpHbVgyakZJN0R3SkhPQTlqYVdaM3JnZEhVbWtjelowN0liTVhkekVkblMxd3ZFQjA2dXZhSEdYdWppa3VWekZ0UFRvYk9MUFJsODBLenV0MzMyNDh0aXNSWTdoektWV0NxUEkxampUc0E?oc=5",
@@ -514,30 +522,12 @@
       "summary": "鳳月杏と天紫珠李を超特大写真で！宝塚歌劇団「すみれ通信」23日付サンスポ大阪本社発行版で掲載 ウエブで先行予約発売スタート  サンスポ"
     },
     {
-      "id": "seed_009",
-      "title": "雪組トップスター朝美絢と新トップ娘役音彩唯が紡ぐ新たな絆！大劇場公演開幕",
-      "link": "https://kageki.hankyu.co.jp/news/20260904_003.html",
-      "source": "宝塚歌劇公式",
-      "source_type": "official",
-      "published_at": "2026-12-20T18:52:53.117186",
-      "published_str": "2026/12/20 18:52",
-      "image": "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?w=800&auto=format&fit=crop&q=80",
-      "troupe": "snow",
-      "troupe_name": "雪組",
-      "stars": [
-        "朝美絢",
-        "音彩唯",
-        "瀬央ゆりあ"
-      ],
-      "summary": "雪組トップスター朝美絢を中心に、新トップ娘役音彩唯、2番手スター瀬央ゆりあが織りなす華麗なステージ。温かみのある歌声と華やかな演技で魅了。"
-    },
-    {
-      "id": "02858209e9d2",
-      "title": "宝塚花組トップ永久輝せあ、黄泉（よみ）の帝王役に「気持ちと衣装、照明が合った時に唯一無二」",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3TWVld0hpU21ZUzZXLXRYQkFNdU5tZHpZOFl5VHlYUGpvVFRFQUZPSTkwZG5qTUlpR0lIMUltTjdPME5JeUl5NzFfc19lREhrd0FFemZaZWJTbkFTcmQzZUJjTVItakdGT2doa2MtQmM3Mmh1dWhN0gF_QVVfeXFMT2twbjFWTjY5V1BkRVpHS1RJNUNOZHVBYnBSMzZwWngyLXZUdG5OYWVlZ2xiN3k3WGl0SFZYWk5mc0VqRl9uaEdkT1hSanFXbU91UG5QaVBOTGgtY3lwcDhsSXVVSFNoOHlvTEZldmVSMHRqTk9oTWk1V0lQNTE3RQ?oc=5",
-      "source": "日刊スポーツ",
+      "id": "83aa5ab06b44",
+      "title": "宝塚花組トップ永久輝せあ、黄泉（よみ）の帝王役に「気持ちと衣装、照明が合った時に唯一無二」（日刊スポーツ）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dmZQN21CU2JwaXdLQ254N3ZncC0wRWdGWTU3aXlMdW4zNVg4aWN5SXhFcWRDT2JDc3lwdzFCS1E4d0pyVmZIcmdqZ1FBcnBnM0xsVHdhVDJ3aWQwQS03OU1IbjRiQ2Z0S3VxdTRzM0I4Y2hQcTB1b0ZWaVAzTVk?oc=5",
+      "source": "Yahoo!ニュース",
       "source_type": "media",
-      "published_at": "2026-12-18T10:41:16",
+      "published_at": "2026-12-18T10:41:17",
       "published_str": "2026/12/18 10:41",
       "image": null,
       "troupe": "flower",
@@ -545,7 +535,7 @@
       "stars": [
         "永久輝せあ"
       ],
-      "summary": "宝塚花組トップ永久輝せあ、黄泉（よみ）の帝王役に「気持ちと衣装、照明が合った時に唯一無二」  日刊スポーツ"
+      "summary": "宝塚花組トップ永久輝せあ、黄泉（よみ）の帝王役に「気持ちと衣装、照明が合った時に唯一無二」（日刊スポーツ）  Yahoo!ニュース"
     },
     {
       "id": "6062fe19194b",
@@ -565,20 +555,20 @@
       "summary": "宝塚花組「エリザベート」永久輝せあ＆星空美咲 「大きな愛、届けたい」囲み一問一答全文  産経ニュース"
     },
     {
-      "id": "8e376e19516c",
-      "title": "宝塚花組「エリザベート」通し舞台稽古 トップ永久輝せあ「勇気をお届けできる作品」 (スポニチアネックス)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGJMb0RGVFRTQVJnaEJSLU43cmJHQnlDSl95UllwZ0FteTZpRUhhSEhrZG9iMTNFWDEyc1JHenctY05ISnFFOWw0WnJiZDRydldsbll1SXZvNTVKQXctMV83dVNpYmUxSTBRMGp1cERPRk5aNU80dnJERVFqSUNFTWpxYnl5UFZpSGU4dnJR?oc=5",
-      "source": "Yahoo!ニュース",
+      "id": "5962c44e6c9b",
+      "title": "宝塚花組「エリザベート」通し舞台稽古 トップ永久輝せあ「勇気をお届けできる作品」",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0s0X0E3c2hOOUNYQlBzUVd6b3NqVVJ6VkhXWVdHR1c4WnpVM1JTamQtSnFwMElHNEtydHc3Vm5GaFpDUWl0bU56SDRTelBZbnpURXpFV0xRTVF6VjRHTmNyRkxUUzFmbXM4SGhLUGJoZ0M4aEdsWm5IRVMwaC15cndCQ1VSczZ5MTNaTi1DdFlmdTNjcWc?oc=5",
+      "source": "スポニチ Sponichi Annex",
       "source_type": "media",
-      "published_at": "2026-12-18T09:39:39",
-      "published_str": "2026/12/18 09:39",
+      "published_at": "2026-12-18T09:38:00",
+      "published_str": "2026/12/18 09:38",
       "image": null,
       "troupe": "flower",
       "troupe_name": "花組",
       "stars": [
         "永久輝せあ"
       ],
-      "summary": "宝塚花組「エリザベート」通し舞台稽古 トップ永久輝せあ「勇気をお届けできる作品」 (スポニチアネックス)  Yahoo!ニュース"
+      "summary": "宝塚花組「エリザベート」通し舞台稽古 トップ永久輝せあ「勇気をお届けできる作品」  スポニチ Sponichi Annex"
     },
     {
       "id": "2e281d1fe28e",
@@ -596,24 +586,6 @@
         "星空美咲"
       ],
       "summary": "名作「エリザベート」が宝塚で８年ぶり上演 花組トップの永久輝せあ＆星空美咲も感無量「これが愛なのか」  スポーツ報知"
-    },
-    {
-      "id": "seed_010",
-      "title": "【初日レポ】月組『NINE』初日観劇！鳳月杏の圧倒的な大人の魅力と天紫珠李の美しさ",
-      "link": "https://ameblo.jp/imoko3838/entry-12978350163.html",
-      "source": "宝塚ファンのいもこブログ",
-      "source_type": "fan",
-      "published_at": "2026-12-20T14:52:53.117186",
-      "published_str": "2026/12/20 14:52",
-      "image": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&auto=format&fit=crop&q=80",
-      "troupe": "moon",
-      "troupe_name": "月組",
-      "stars": [
-        "鳳月杏",
-        "天紫珠李",
-        "風間柚乃"
-      ],
-      "summary": "月組東急シアターオーブ公演『NINE』の初日観劇記！鳳月杏の色気と哀愁漂う大人の男役像、天紫珠李と風間柚乃の好演を熱く語る。"
     },
     {
       "id": "d38c53c87354",
@@ -649,8 +621,8 @@
       "link": "https://kageki.hankyu.co.jp/news/20260901_001.html",
       "source": "宝塚歌劇公式",
       "source_type": "official",
-      "published_at": "2026-12-19T13:52:53.117186",
-      "published_str": "2026/12/19 13:52",
+      "published_at": "2026-12-19T19:12:26.886926",
+      "published_str": "2026/12/19 19:12",
       "image": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&auto=format&fit=crop&q=80",
       "troupe": "all",
       "troupe_name": "全体・その他",
@@ -756,9 +728,23 @@
       "summary": "宝塚退団20年、元星組トップスター・湖月わたるが再び男役を演じる人気役者に！（島田薫） - エキスパート  Yahoo!ニュース"
     },
     {
-      "id": "79d687dfb538",
-      "title": "宝塚歌劇団、宝塚大劇場の新緞帳「Grace」を発表 17日の月組公演でお披露目 (サンケイスポーツ)",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObmpxd1ZXbHRXTzljTTV1NTcyX0pkWTIxb21EMG95UTFhaS1lbms1OU1qcFhpVW0tRE1uSUhORWMtVmpPTFJLVm5MVWh0RUFmUzRod1BFUkczeGw3MlJUTXRJcU0yY1lnUzVuMVh6UG40OEQ3cFdkRWdXNi1VSkNmbzR3WjQ0clBISGpyVHdB?oc=5",
+      "id": "2998c432c9eb",
+      "title": "TAKARAZUKA NEWS Pick Up #828「花組宝塚大劇場公演『エリザベート－愛と死の輪舞－』突撃レポート」～2026年10月より～ | Lemino(レミノ) - 映画・ドラマ・アニメや音楽・ライブが見放題",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTV5T1pjZnEwOFZQTVdlNVQ1SDFMS2NLZlBpSjlsODRXaEhjM255TnFzVDA1ZVB2Tl90WU9rLWZJZXRGaUFlaUc4dThxaUlUM08waGhqZXg0aXN6LW83Wm1mWWtseEdLR0QzdTBKNk9acjVMbjZVUldlQW5HSmZKaWNVbmJNV3pSRU5XZGZuMzdiTnpHVXhXMmNyNTh6SjZOYjFr?oc=5",
+      "source": "Lemino",
+      "source_type": "media",
+      "published_at": "2026-12-14T21:42:13",
+      "published_str": "2026/12/14 21:42",
+      "image": null,
+      "troupe": "flower",
+      "troupe_name": "花組",
+      "stars": [],
+      "summary": "TAKARAZUKA NEWS Pick Up #828「花組宝塚大劇場公演『エリザベート－愛と死の輪舞－』突撃レポート」～2026年10月より～ | Lemino(レミノ) - 映画・ドラマ・アニメや音楽・ライブが見放題  Lemino"
+    },
+    {
+      "id": "cf3a499dcb8a",
+      "title": "宝塚歌劇団、宝塚大劇場の新緞帳「Grace」を発表 17日の月組公演でお披露目（サンケイスポーツ）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oVG5hZXhqYTZCZXRFenVhS0xHS3AwZWtEb0k1X295dEp6RzFscjZ6R005UTdidFlxTXpjR3RZMFFqLXk2SkFhQUhadnZfSzk1NGkyOXI1dF9QRWltcUxXcXNxYkNLZTh5UXoyVF9IQmpWTkZEMTBma3ZpeWhXUlU?oc=5",
       "source": "Yahoo!ニュース",
       "source_type": "media",
       "published_at": "2026-12-17T03:55:08",
@@ -767,21 +753,7 @@
       "troupe": "moon",
       "troupe_name": "月組",
       "stars": [],
-      "summary": "宝塚歌劇団、宝塚大劇場の新緞帳「Grace」を発表 17日の月組公演でお披露目 (サンケイスポーツ)  Yahoo!ニュース"
-    },
-    {
-      "id": "b294393d0a1b",
-      "title": "宝塚月組、次期トップに風間さん 娘役は瑠璃さん",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzSFFfWW5PbXlEckM4dlRtV1Y4cm5RMXEzb3A0QUNxSmNqc0pvaTZuV25NbXJBY1VuaXZxSWRQU0NQbVdaRUxYS0Nuc21uQU1tR1FqelFKRUZNekpwTEIzcldfb0s5NHBCQzd4Z3ltTQ?oc=5",
-      "source": "山陽新聞",
-      "source_type": "media",
-      "published_at": "2026-12-17T03:08:10",
-      "published_str": "2026/12/17 03:08",
-      "image": null,
-      "troupe": "moon",
-      "troupe_name": "月組",
-      "stars": [],
-      "summary": "宝塚月組、次期トップに風間さん 娘役は瑠璃さん  山陽新聞"
+      "summary": "宝塚歌劇団、宝塚大劇場の新緞帳「Grace」を発表 17日の月組公演でお披露目（サンケイスポーツ）  Yahoo!ニュース"
     },
     {
       "id": "5cf09abc6ddf",
@@ -813,6 +785,20 @@
         "星空美咲"
       ],
       "summary": "宝塚歌劇花組の舞台写真ラベル缶が12月15日から全国自販機に、永久輝せあ・星空美咲ら全13種（ステージナタリー）  Yahoo!ニュース"
+    },
+    {
+      "id": "6498fded0dff",
+      "title": "【リリース】宝塚歌劇「TAG LIVE LABEL」第4弾花組 発売（宝塚クリエイティブアーツ）",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xcEV3bDliQVFMU0ZpQzRzVmlOMlBtWUtZQWFaRi1vNUJ0SGhLVkV1RFBOcnVZTVpIdk1lOUhVb3BNa3k4S1FqUDQ1ZHFWN2toQnFFX3RqVk5NZ2t5WlNUazk2QlhvTFdqRnc?oc=5",
+      "source": "PR TIMES",
+      "source_type": "media",
+      "published_at": "2026-12-14T03:50:01",
+      "published_str": "2026/12/14 03:50",
+      "image": null,
+      "troupe": "flower",
+      "troupe_name": "花組",
+      "stars": [],
+      "summary": "【リリース】宝塚歌劇「TAG LIVE LABEL」第4弾花組 発売（宝塚クリエイティブアーツ）  PR TIMES"
     },
     {
       "id": "f585ff891c38",
@@ -871,20 +857,6 @@
       "summary": "【宝塚】月組次期トップ　本拠地お披露目作は「泣くな道真」と「Ma Célébration!」  日刊スポーツ"
     },
     {
-      "id": "34809eedcc90",
-      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oc1h0UzZBcUliT21wZHZURjJ6eW5lSTRQZ0pHUnRPZURmYVZCVDMxSnc0Z21fMmw1WnF2RXdvY0pmd0JPWlRvMEdHMW1KUUxzMlc2ZThxVld5bENQY2NNV1JmOXVfYjktVmlN?oc=5",
-      "source": "宝塚歌劇公式ホームページ",
-      "source_type": "media",
-      "published_at": "2026-12-15T08:00:00",
-      "published_str": "2026/12/15 08:00",
-      "image": null,
-      "troupe": "all",
-      "troupe_name": "全体・その他",
-      "stars": [],
-      "summary": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！  宝塚歌劇公式ホームページ"
-    },
-    {
       "id": "af4bb3a7d9c6",
       "title": "（追）月組ミュージック・パフォーマンス",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CTURvbVJEZkxzcmE1NHF6TlpsSGJ4cTZ5aEdSUWxhMGJtUHE2SGF0S3p3VGxJMHRIY1pZaUZ5a2M4ZWNYdkxQZi1yUTlZb3ZRWm9IZ3ItX0YyV01ES0hB?oc=5",
@@ -897,6 +869,20 @@
       "troupe_name": "月組",
       "stars": [],
       "summary": "（追）月組ミュージック・パフォーマンス  宝塚歌劇公式ホームページ"
+    },
+    {
+      "id": "34809eedcc90",
+      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oc1h0UzZBcUliT21wZHZURjJ6eW5lSTRQZ0pHUnRPZURmYVZCVDMxSnc0Z21fMmw1WnF2RXdvY0pmd0JPWlRvMEdHMW1KUUxzMlc2ZThxVld5bENQY2NNV1JmOXVfYjktVmlN?oc=5",
+      "source": "宝塚歌劇公式ホームページ",
+      "source_type": "media",
+      "published_at": "2026-12-15T08:00:00",
+      "published_str": "2026/12/15 08:00",
+      "image": null,
+      "troupe": "all",
+      "troupe_name": "全体・その他",
+      "stars": [],
+      "summary": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！  宝塚歌劇公式ホームページ"
     },
     {
       "id": "c6625f5e5715",
@@ -1160,6 +1146,20 @@
       "summary": "＜タカラヅカ・スカイ・ステージ＞1月ラインアップのお知らせ  宝塚歌劇公式ホームページ"
     },
     {
+      "id": "d19f69631055",
+      "title": "A2Care貸切公演 2027年3月 東京宝塚劇場 月組公演《愛おしいを護る(まもる)》チケットプレゼントキャンペーンを開始",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11SWtkdGZPZWlhNFRGUnhTQVVHWmdwZmZEMEl0b3BXODlxalRRRW1vT3JUZmlrUU9tYzVTbUd3NjlEdDRTSDFwRC1HcFhpSVNzbVYwNENNd1c4N2NQMHUtVWZURFdHRGl5NXE4?oc=5",
+      "source": "PR TIMES",
+      "source_type": "media",
+      "published_at": "2026-12-01T08:00:00",
+      "published_str": "2026/12/01 08:00",
+      "image": null,
+      "troupe": "moon",
+      "troupe_name": "月組",
+      "stars": [],
+      "summary": "A2Care貸切公演 2027年3月 東京宝塚劇場 月組公演《愛おしいを護る(まもる)》チケットプレゼントキャンペーンを開始  PR TIMES"
+    },
+    {
       "id": "335f987e1cdb",
       "title": "（追）＜動画配信サービス タカラヅカ・オン・デマンド＞12月15日配信開始のラインアップ（花の業平（'25年月組・全国）RRR × TAKA\"R\"AZUKA ～√Bheem～（'24年星組・宝塚・千秋楽）他）",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ra0ZWeVc1NEZrYUk3WW92SlpNMFZsV0RMUnREX3ZYY1JfOXV5M3loWFF6ZTNSOTdTY2gwZDhqYWxaMGIyeWFZUW9Vc1FMYWI4eEJuakNFYWlocG9WXzMxRVhpOA?oc=5",
@@ -1188,20 +1188,18 @@
       "summary": "歌劇が好きなSさん @i_love_revue 歴が浅い宝塚ファンの方と話してたら気分を害された様子だったので何で？？と思ったら私が某スターさんを「中卒」と言ったのを馬鹿にしたと思ったようで😭 違うねん！！この界隈ではむしろ褒め言葉的な！？すごいことなんすよ！！！ 2026-11-24 12:40:12"
     },
     {
-      "id": "28bd475d528c",
-      "title": "【ゲーテ11月号】宝塚歌劇団 雪組トップスター・朝美絢を独占取材。エグゼクティブが買うべきコート、織田裕二etc.",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbWNxVV9sN0l0c3RiMklVMURfVXJncEV2ellsTFR0dWRHMEdtT2s3WUlSYzliMlhqU2U0WWlGMUtxME9LUFZCUm9mUy03LVpieGlWVTFR?oc=5",
-      "source": "GOETHE[ゲーテ]",
+      "id": "e26f22f7eb04",
+      "title": "【宝塚ＯＧ訪問】元星組トップ娘役・舞空瞳、来年２月に退団後初ステージ「娘役時代とは違う“今の自分”を」 栄養士の資格を目指し猛勉強も（スポーツ報知）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwc1ZYZjRYYTh5ZHBMdGZDV2l2QnNZQVRDZ2hhX2d0SG9FbG5JVHAzQUtyX1NpYUVIUkVPRU55ZjlJeWpGRmtSbXpKV2QwMWxTOE1zNzFFd1dvN2pvNnFxQ3Bmb196R2YweUdOaFg2em1fMnhxZGJELUxaRzE5eUk?oc=5",
+      "source": "Yahoo!ニュース",
       "source_type": "media",
-      "published_at": "2026-11-25T08:00:00",
-      "published_str": "2026/11/25 08:00",
+      "published_at": "2026-11-22T08:00:00",
+      "published_str": "2026/11/22 08:00",
       "image": null,
-      "troupe": "snow",
-      "troupe_name": "雪組",
-      "stars": [
-        "朝美絢"
-      ],
-      "summary": "【ゲーテ11月号】宝塚歌劇団 雪組トップスター・朝美絢を独占取材。エグゼクティブが買うべきコート、織田裕二etc.  GOETHE[ゲーテ]"
+      "troupe": "star",
+      "troupe_name": "星組",
+      "stars": [],
+      "summary": "【宝塚ＯＧ訪問】元星組トップ娘役・舞空瞳、来年２月に退団後初ステージ「娘役時代とは違う“今の自分”を」 栄養士の資格を目指し猛勉強も（スポーツ報知）  Yahoo!ニュース"
     },
     {
       "id": "73a9f4b35bb0",
@@ -1418,20 +1416,6 @@
       "summary": "＜ライブ配信＞雪組 宝塚バウホール公演『Snowing!!』  宝塚歌劇公式ホームページ"
     },
     {
-      "id": "f86c289121f1",
-      "title": "「もう最高にHappyでした」元宝塚歌劇団・雪組コンビの美しい国立観戦ツーショットが話題! 「お二人共、サッカーに沼りましたねぇ」“推し”武藤嘉紀のゴールに興奮（サッカー批評Web）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83VTR0clJwTG1TdnFZMWtTRW5HVzhJYzVFclUydEtaSEdZS0dKQ2I4TEZ4dnlDekVxTVQxOGVDOW5XS3ZpQmRGZlEyVEh6X1lOX3pnYUJLbU16VzhSRUdZUko2VlFZallXX254WTQzZ1YxZG9fNGNaTlhOdFhxS0E?oc=5",
-      "source": "Yahoo!ニュース",
-      "source_type": "media",
-      "published_at": "2026-11-10T08:00:00",
-      "published_str": "2026/11/10 08:00",
-      "image": null,
-      "troupe": "snow",
-      "troupe_name": "雪組",
-      "stars": [],
-      "summary": "「もう最高にHappyでした」元宝塚歌劇団・雪組コンビの美しい国立観戦ツーショットが話題! 「お二人共、サッカーに沼りましたねぇ」“推し”武藤嘉紀のゴールに興奮（サッカー批評Web）  Yahoo!ニュース"
-    },
-    {
       "id": "d7643b284c76",
       "title": "宝塚月組、次期トップコンビは“３桁学年”初就任の風間柚乃＆現星組→来年３月組替えの瑠璃花夏（スポーツ報知）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yUmktckRCaU1OWUtiWm85dF9PSnlGU1otMDNCLWc2QWlIV29wVUp4ZnVUQ3pMVmp0VXRESThjSFJ1Si1BLUYtckRaUHF6enNNUGpNNnlLdHF4Z29XZWhzOHZoelpVRl9weEFwTk8xb0xFWmF2UzJzMmhDOVhaR2s?oc=5",
@@ -1504,6 +1488,22 @@
       "troupe_name": "星組",
       "stars": [],
       "summary": "おはようさん(^o^)いもこです！星組東京RRR初日おめでとうさん！脳内エリザベートのいもこですが（笑）東京も行ってきたよ！宝塚千秋楽以来で久し振りのRRRやん〜宝塚の初日はまだ8月で真夏日やった！もう晩秋みたいに寒いなか又RRRやってはる星っ子にはご苦労さん！ありがとう！って敬意しかありませんm(_ _)mありちゃん&うたちゃんは休み返上でタイまで連れていかれて働かされて(-_-;)気の毒すぎる"
+    },
+    {
+      "id": "59ce146b61a7",
+      "title": "暁千星がダイナミックに躍動！宝塚歌劇星組「RRR」ラーマ編 「同じ役でも新しい感情に」",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLcTJJZWZOaVUtbkxiNlVaVE5IWXdiSDZydThyaHlLZ1hQbGg0a2M1T3B1TnZLdzlPMGVUWkRUT09JclJ2aGVPY0FfQU8?oc=5",
+      "source": "ナタリー",
+      "source_type": "media",
+      "published_at": "2026-10-31T07:00:00",
+      "published_str": "2026/10/31 07:00",
+      "image": null,
+      "troupe": "star",
+      "troupe_name": "星組",
+      "stars": [
+        "暁千星"
+      ],
+      "summary": "暁千星がダイナミックに躍動！宝塚歌劇星組「RRR」ラーマ編 「同じ役でも新しい感情に」  ナタリー"
     }
   ]
 }
